@@ -36,6 +36,13 @@
 
 ## Why ONYX?
 
+| Feature | **ONYX** | Raw `yt-dlp` CLI | Ad-Supported Downloaders |
+| :--- | :---: | :---: | :---: |
+| **Native UI, Queue &amp; Playlist Picker** | Yes | CLI only | Cluttered / Ads |
+| **Windows Desktop + Android Mobile** | Unified Ecosystem | Desktop / Termux | Fragmented |
+| **Built-In FFmpeg Studio &amp; Vault** | Yes | Manual commands | Paywalled |
+| **Local-Only (No Ads, No Accounts)** | Yes | Yes | Rarely |
+
 - **No terminal friction:** Everything `yt-dlp` and `FFmpeg` do—playlists, quality inspection, batch queues, audio extraction, and compression—inside a clean, fast native UI.
 - **No ads, bloat, or cloud accounts:** 100% local execution with a minimalist Pure AMOLED (`#000000`) &amp; Pearl Light interface and full English (LTR) / Arabic (RTL) support.
 - **Built for both devices:** One consistent media studio experience across Windows Desktop (`30.98 MB` portable EXE) and Android (`13.15 MB` ARM64 APK with Media3 players and an encrypted Vault).
@@ -166,5 +173,5 @@ ONYX is intended strictly for **personal archiving, offline access, and managing
 ---
 
 <p align="center">
-  <sub>Created by Abdulrhman Elghareeb &bull; Official ONYX Distribution &bull; <a href="SECURITY.md">Security Policy</a> &bull; <a href="LICENSE">License</a> &bull; <a href="README.ar.md">العربية</a></sub>
+  <sub>Created by Abdulrhman Elghareeb &bull; ONYX &bull; <a href="SECURITY.md">Security Policy</a> &bull; <a href="LICENSE">Binary License</a> &bull; <a href="README.ar.md">العربية</a></sub>
 </p>
