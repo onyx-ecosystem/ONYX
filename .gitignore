@@ -1,0 +1,2 @@
+# Keep large release binaries out of Git history (published via GitHub Releases)
+releases/
