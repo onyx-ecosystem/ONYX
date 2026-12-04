@@ -49,7 +49,7 @@ All official ONYX binaries are distributed exclusively through **[GitHub Release
 | **ONYX Mobile v2.0.0** | Android 7.0+ (API 24–36) | `arm64-v8a` (64-bit) | — | *Pending production keystore signing* |
 | **Checksums** | All Platforms | SHA-256 Verification | — | **[SHA256SUMS.txt](https://github.com/onyx-ecosystem/ONYX/releases/download/v2.0.0/SHA256SUMS.txt)** |
 
-> **Signing Policy:** Production-signed Android APKs will be published to Releases as soon as final release keystore signing is completed. Debug-signed APKs are never published.
+> **Signing Policy:** The production-signed Android ARM64 APK will be published to Releases as soon as final release keystore signing is completed. Debug-signed APKs are never published.
 
 ---
 
@@ -69,32 +69,6 @@ All official ONYX binaries are distributed exclusively through **[GitHub Release
 - **FFmpeg Media Studio** — Extract 320 kbps MP3 audio, convert to H.264/AAC MP4, create animated GIFs, and compress videos to 25 MB for Discord/WhatsApp.
 - **Browser Cookies &amp; SponsorBlock** — Direct cookie import from Chrome, Edge, Firefox, or Brave, plus automatic sponsor segment skipping.
 - **AMOLED Dark, Pearl Light &amp; Arabic RTL** — Instant theme and language switching with synchronized Windows dark title bar.
-
-### Desktop Screenshots
-
-#### Download Queue &amp; Playlist Inspector
-<p align="center">
-  <img src="assets/screenshots/desktop/desktop-queue-amoled.png" alt="ONYX Desktop Download Queue" width="49%" />
-  <img src="assets/screenshots/desktop/desktop-analyze-modal.png" alt="ONYX Desktop Playlist Analysis" width="49%" />
-</p>
-
-#### Media Library &amp; FFmpeg Media Studio
-<p align="center">
-  <img src="assets/screenshots/desktop/desktop-library-amoled.png" alt="ONYX Desktop Media Library" width="49%" />
-  <img src="assets/screenshots/desktop/desktop-tools-amoled.png" alt="ONYX Desktop FFmpeg Studio" width="49%" />
-</p>
-
-#### Pearl Light Theme &amp; Arabic RTL Interface
-<p align="center">
-  <img src="assets/screenshots/desktop/desktop-home-pearl.png" alt="ONYX Desktop Pearl Light" width="49%" />
-  <img src="assets/screenshots/desktop/desktop-home-arabic-rtl.png" alt="ONYX Desktop Arabic RTL" width="49%" />
-</p>
-
-#### Settings &amp; Desktop Overview Poster
-<p align="center">
-  <img src="assets/screenshots/desktop/desktop-settings-amoled.png" alt="ONYX Desktop Settings" width="49%" />
-  <img src="assets/branding/poster-2-desktop.png" alt="ONYX Desktop Promotional Poster" width="49%" />
-</p>
 
 ---
 
@@ -116,35 +90,9 @@ All official ONYX binaries are distributed exclusively through **[GitHub Release
 - **On-Device FFmpegKit Tools** — Extract 320 kbps MP3 audio, compress video with H.264, edit container metadata tags, and export library JSON backups.
 - **Hardware-Backed Private Vault** — Android Keystore **AES-256-GCM** encrypted media vault with PBKDF2 PIN lockout protection.
 
-### Mobile Screenshots
-
-#### Home (AMOLED Dark), Media Analysis &amp; Media Library
-<p align="center">
-  <img src="assets/screenshots/mobile/mobile-home-amoled.png" alt="ONYX Mobile Home AMOLED" width="31%" />
-  <img src="assets/screenshots/mobile/mobile-analyze.png" alt="ONYX Mobile Media Analysis" width="31%" />
-  <img src="assets/screenshots/mobile/mobile-library-amoled.png" alt="ONYX Mobile Media Library" width="31%" />
-</p>
-
-#### FFmpeg Tools &amp; Vault, Settings &amp; About
-<p align="center">
-  <img src="assets/screenshots/mobile/mobile-tools-amoled.png" alt="ONYX Mobile Tools & Vault" width="31%" />
-  <img src="assets/screenshots/mobile/mobile-settings-amoled.png" alt="ONYX Mobile Settings" width="31%" />
-  <img src="assets/screenshots/mobile/mobile-about-amoled.png" alt="ONYX Mobile About" width="31%" />
-</p>
-
-#### Pearl Light Theme &amp; Arabic RTL Interface
-<p align="center">
-  <img src="assets/screenshots/mobile/mobile-home-pearl.png" alt="ONYX Mobile Pearl Light" width="31%" />
-  <img src="assets/screenshots/mobile/mobile-home-arabic-rtl.png" alt="ONYX Mobile Arabic RTL" width="31%" />
-</p>
-
 ---
 
 ## Ecosystem Comparison
-
-<p align="center">
-  <img src="assets/branding/poster-4-features.png" alt="ONYX Studio Capabilities" width="100%" />
-</p>
 
 | Capability | ONYX Desktop (Windows) | ONYX Mobile (Android) |
 | :--- | :---: | :---: |
@@ -197,7 +145,7 @@ All official ONYX binaries are distributed exclusively through **[GitHub Release
 
 - **Desktop — Missing FFmpeg warning:** Run `winget install Gyan.FFmpeg` or place `ffmpeg.exe` and `ffprobe.exe` in a `bin/` folder next to `ONYX-Desktop-v2.0.0-Windows-x64.exe`.
 - **Desktop — Site login / bot verification:** Open **Settings → Browser Cookies** and select your installed browser (`chrome`, `edge`, `firefox`, or `brave`).
-- **Mobile — "App not installed":** Confirm the APK matches your device ABI (`arm64-v8a` or `universal`) and uninstall any older debug build first.
+- **Mobile — "App not installed":** Confirm your device supports `arm64-v8a` and uninstall any older debug build first.
 
 ---
 
