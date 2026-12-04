@@ -13,8 +13,8 @@
     <img src="https://img.shields.io/badge/ONYX%20Desktop-Windows%20x64%20v2.0.0-000000?style=for-the-badge&logo=windows&logoColor=FFFFFF" alt="Download ONYX Desktop" />
   </a>
   &nbsp;
-  <a href="#onyx-mobile--android">
-    <img src="https://img.shields.io/badge/ONYX%20Mobile-Android%20v2.0.0-141418?style=for-the-badge&logo=android&logoColor=FFFFFF" alt="Explore ONYX Mobile" />
+  <a href="https://github.com/onyx-ecosystem/ONYX/releases/download/v2.0.0/ONYX-Mobile-v2.0.0-arm64-v8a.apk">
+    <img src="https://img.shields.io/badge/ONYX%20Mobile-Android%20ARM64%20v2.0.0-141418?style=for-the-badge&logo=android&logoColor=FFFFFF" alt="Download ONYX Mobile" />
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/Languages-English%20%7C%20العربية%20RTL-141418?style=for-the-badge" alt="English and Arabic RTL" />
@@ -46,10 +46,9 @@ All official ONYX binaries are distributed exclusively through **[GitHub Release
 | Product | Platform | Architecture / Variant | Size | Status &amp; Download |
 | :--- | :--- | :--- | ---: | :--- |
 | **ONYX Desktop v2.0.0** | Windows 10 / 11 | `x64` (Standalone EXE) | 30.98 MB | **[ONYX-Desktop-v2.0.0-Windows-x64.exe](https://github.com/onyx-ecosystem/ONYX/releases/download/v2.0.0/ONYX-Desktop-v2.0.0-Windows-x64.exe)** |
-| **ONYX Mobile v2.0.0** | Android 7.0+ (API 24–36) | `arm64-v8a` (64-bit) | — | *Pending production keystore signing* |
-| **Checksums** | All Platforms | SHA-256 Verification | — | **[SHA256SUMS.txt](https://github.com/onyx-ecosystem/ONYX/releases/download/v2.0.0/SHA256SUMS.txt)** |
+| **ONYX Mobile v2.0.0** | Android 7.0+ (API 24–36) | `arm64-v8a` (64-bit APK) | 13.15 MB | **[ONYX-Mobile-v2.0.0-arm64-v8a.apk](https://github.com/onyx-ecosystem/ONYX/releases/download/v2.0.0/ONYX-Mobile-v2.0.0-arm64-v8a.apk)** |
 
-> **Signing Policy:** The production-signed Android ARM64 APK will be published to Releases as soon as final release keystore signing is completed. Debug-signed APKs are never published.
+> **Verified Production Releases:** Both ONYX Desktop and ONYX Mobile (production-signed) are available directly from **[GitHub Releases](https://github.com/onyx-ecosystem/ONYX/releases/tag/v2.0.0)**.
 
 ---
 
@@ -129,7 +128,17 @@ All official ONYX binaries are distributed exclusively through **[GitHub Release
   - `READ_MEDIA_VIDEO` / `AUDIO` / `IMAGES` *(or legacy storage on Android ≤ 12)*: Display and play downloaded files in Library.
   - `FOREGROUND_SERVICE` (`DATA_SYNC` &amp; `MEDIA_PLAYBACK`): Keep active downloads and background audio playback running when minimized.
   - `POST_NOTIFICATIONS` &amp; `WAKE_LOCK`: Show download progress, playback controls, and prevent interruptions during active transfers.
-- **Steps (once production-signed APK is live):** Download `ONYX-Mobile-v2.0.0-arm64-v8a.apk`, verify SHA-256 against `SHA256SUMS.txt`, and install on your Android device.
+- **Steps:**
+  1. Download **[ONYX-Mobile-v2.0.0-arm64-v8a.apk](https://github.com/onyx-ecosystem/ONYX/releases/download/v2.0.0/ONYX-Mobile-v2.0.0-arm64-v8a.apk)** (`13.15 MB`).
+  2. *(Optional)* Verify SHA-256 checksum:
+     ```bash
+     sha256sum ONYX-Mobile-v2.0.0-arm64-v8a.apk
+     ```
+     Expected `v2.0.0` SHA-256:
+     ```text
+     b17c92a4c15b9e888942d7cfd5d5676d1cba9e6637cade3e2706efcd58c95d78
+     ```
+  3. Open the `.apk` on your Android device, allow installation from your browser/file manager if prompted (*Settings → Install unknown apps*), and launch **ONYX**.
 
 ---
 
@@ -137,7 +146,7 @@ All official ONYX binaries are distributed exclusively through **[GitHub Release
 
 ### v2.0.0 (2026-12-04)
 - **ONYX Desktop:** High-DPI (`PassThrough`) 100%–200% scaling, custom vector icons, native Windows dark title bar sync, zero-idle-CPU event-driven queue, async Media Library scanner, 51.2% smaller standalone EXE (30.98 MB), and 4.3× faster startup (~1.4 s).
-- **ONYX Mobile:** Pure AMOLED + Liquid Glass UI, Media3 ExoPlayer &amp; background Audio `MediaSessionService`, on-device FFmpegKit tools, AES-256-GCM hardware Vault, Pearl Light theme, and Arabic RTL support *(production release signing pending)*.
+- **ONYX Mobile:** Pure AMOLED + Liquid Glass UI, Media3 ExoPlayer &amp; background Audio `MediaSessionService`, on-device FFmpegKit tools, AES-256-GCM hardware Vault, Pearl Light theme, and Arabic RTL support (production-signed ARM64 APK, 13.15 MB).
 
 ---
 
